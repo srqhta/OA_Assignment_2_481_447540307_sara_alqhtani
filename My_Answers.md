@@ -1,10 +1,10 @@
 # My Answers - Assignment 2 (CFLP: Tabu Search vs Genetic Algorithm vs Gurobi)
 
 **Student Information:**
-- **Student ID:** ___________________________
-- **Student Name:** ___________________________
-- **Gurobi Version Used:** [ ] Academic [ ] Free
-- **Date Completed:** ___________________________
+- **Student ID:** 447540307
+- **Student Name:** sara alqhtani
+- **Gurobi Version Used:** [ x ] Academic [ ] Free
+- **Date Completed:** 28 november 2026
 
 > Use specific numbers from **YOUR** results (`results_student_<ID>.csv/.xlsx`) and reference the plots by name (e.g., "As shown in `gap_by_size.png`..."). Explain **why**, not only **what**.
 
